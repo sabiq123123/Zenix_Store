@@ -1,0 +1,16 @@
+/* Featured Products CSS - Zenix Store */
+
+.featured-header {
+  margin-bottom: 3.5rem;
+}
+
+.featured-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 3.5rem;
+}
+
+.featured-footer .btn {
+  padding: 0.9rem 2.2rem;
+  box-shadow: var(--shadow-md);
+}

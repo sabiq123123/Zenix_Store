@@ -1,0 +1,9 @@
+{
+  "short_name": "Zenix Store",
+  "name": "Zenix Store - E-Commerce",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#ffffff"
+}
